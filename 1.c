@@ -81,11 +81,9 @@ void generate(int (*gcd)(int, int), char *bestFile, char *worstFile)
                 if (count > max) max = count;
             }
         }
-
         fprintf(best, "%d\t%d\n", n, min);
         fprintf(worst, "%d\t%d\n", n, max);
     }
-
     fclose(best);
     fclose(worst);
 }
@@ -103,16 +101,13 @@ void plotter()
 int main()
 {
     int ch;
-
     printf("1. Tester\n2. Plotter\nEnter choice: ");
     scanf("%d", &ch);
-
     if (ch == 1)
         tester();
     else if (ch == 2)
         plotter();
     else
         printf("Invalid choice");
-
     return 0;
 }
